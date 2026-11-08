@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/analytics.js" defer></script>
 <title>Privacy Policy — Discipler</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -148,7 +149,12 @@ p.body{overflow-wrap:anywhere}
     <h3 class="sub-title">Technical information</h3>
     <p class="body">When you use the Discipler website or app, our hosting providers automatically record information such as your IP address, browser type, device type, the pages you request and the time of each request. We use this only to run, secure and fix the service.</p>
     <p class="body">Discipler's own cookies are only those needed to keep you signed in and to carry you from one step of signing up to the next. A referral link carries its code in the web address, not in a cookie. We do not use analytics cookies, advertising trackers or cross-site tracking.</p>
-    <p class="body">Two providers we rely on run their own technology in your browser:</p>
+    <p class="body">On our public website at trydiscipler.com, and not inside the signed-in app, we use PostHog to understand how visitors use the site.
+      PostHog collects the pages you view, what you click, and session replays, which are recordings of how you move through a page.
+      Form fields are masked in session replays, so a replay does not show what you type.
+      PostHog keeps an identifier in your browser's local storage, not in a cookie.
+      This data is never sold.</p>
+    <p class="body">Two other providers we rely on run their own technology in your browser:</p>
     <ul class="items">
       <li>When you add or change a card or bank account, Stripe's payment form loads from Stripe and uses its own cookies and device information to prevent fraud, as Stripe's privacy policy describes.</li>
       <li>When you sign up, or use our contact form without signing in, Cloudflare Turnstile checks that a person rather than a program is using the form, using information about your browser and device, as Cloudflare's privacy policy describes.</li>
@@ -218,6 +224,7 @@ p.body{overflow-wrap:anywhere}
       <tr><td>Resend</td><td>Sending email, such as codes, password reset links and account notices</td><td>United States</td></tr>
       <tr><td>Cloudflare Turnstile</td><td>Checking that a person, not a program, is signing up or using the contact form</td><td>United States, and Cloudflare's global network</td></tr>
       <tr><td>Google Fonts</td><td>Font delivery for our public website</td><td>United States</td></tr>
+      <tr><td>PostHog</td><td>Analytics and session replays for our public website</td><td>United States</td></tr>
     </table></div>
     <p class="body">We will keep this list current here. Ministries can email <a href="mailto:support@trydiscipler.com">support@trydiscipler.com</a> to be told about changes to it.</p>
     <p class="body"><strong>For legal reasons.</strong> We may disclose information if we believe in good faith it is required by law or by a valid request from a court or government agency, or is necessary to protect the safety of any person, to investigate fraud or abuse of the service, or to protect the rights of Discipler, our users or the public. Where the law allows, we will tell the affected ministry before we do.</p>
@@ -284,7 +291,8 @@ p.body{overflow-wrap:anywhere}
   <div class="section">
     <p class="section-num">11</p>
     <h2 class="section-title">Tracking and Do Not Track</h2>
-    <p class="body">Because Discipler does not use tracking technologies, there is nothing for a Do Not Track or Global Privacy Control signal to turn off.</p>
+    <p class="body">Discipler's signed-in app does not use tracking technologies, so there is nothing in it for a Do Not Track or Global Privacy Control signal to turn off.
+      The PostHog analytics on our public website, described in section 2, does not run in a browser that sends either signal.</p>
   </div>
 
   <div class="section">
