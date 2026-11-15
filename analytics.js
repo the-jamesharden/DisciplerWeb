@@ -1,11 +1,12 @@
 // PostHog analytics for trydiscipler.com.
 // Every page loads this one file from its head. The signed-in app does not.
 
-// Fill in both values from the PostHog project settings to turn analytics on.
-// While either one is empty, this file does nothing at all.
+// Both values come from the PostHog project settings (US region).
+// The project key is public by design; it can only send events, not read them.
+// Emptying either one turns analytics off: this file then does nothing at all.
 const POSTHOG_SETTINGS = {
-  projectKey: '',
-  host: ''
+  projectKey: 'phc_kP8wvSRJD5VpYD4E2DfqRmec7GcdRu4W3xrrdsFRip6J',
+  host: 'https://us.i.posthog.com'
 };
 
 (function () {
