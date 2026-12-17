@@ -1,0 +1,30 @@
+# Discipler
+
+> Discipler is discipleship mentorship software for churches and campus ministries. It helps a ministry match mentors with the people they mentor, keep mentors consistent week to week, and see which mentoring relationships are meeting, which have stalled, and who needs care.
+
+Discipler is made by Discipler LLC, founded by James Harden. It is for adults 18 and over.
+
+## What it does
+
+- Sign-up: mentors and mentees fill in one short form from a link or QR code, or the ministry imports the people it already has.
+- Suggested matches: Discipler suggests mentors and mentees who share free hours and goals, within the ministry's gender and age rules. The ministry approves every match.
+- Weekly check-ins: each mentor answers one short check-in a week about how their mentoring is going. Every answer is kept as meeting history.
+- Dashboard: leaders see who is meeting, who has stalled, and where a mentor raised a concern.
+- Reporting: an Overview shows how many people are in mentorship and how that has grown, for elder boards, donors, or denominational leadership.
+
+## Who it is for
+
+Churches, campus ministries, and other ministries that want mentorship and one-to-one discipleship to happen more regularly, but don't have the staff time to track every relationship by hand in spreadsheets.
+
+## Pricing
+
+One plan priced by size, with every feature in every size: $97 a month for up to 200 people, $147 up to 500, $247 up to 1,000, and a custom price above 1,000. Only people in an active mentoring relationship or group count. The first 30 days are free, and yearly billing is 20% off. Every size includes direct access to the founder with replies within 24 hours.
+
+## Links
+
+- [Home](https://trydiscipler.com/)
+- [Pricing](https://trydiscipler.com/pricing/)
+- [Start a free trial](https://trydiscipler.com/apply.html)
+- [Contact](https://trydiscipler.com/contact/): contact@trydiscipler.com
+- [Blog: Paul Did Not Merely Teach Crowds](https://trydiscipler.com/blog/paul-article.html)
+- [Blog: The Shepherd Cannot Pursue What He Cannot See](https://trydiscipler.com/blog/shepherd-article.html)
