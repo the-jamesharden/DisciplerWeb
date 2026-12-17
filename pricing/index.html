@@ -94,7 +94,6 @@ main{max-width:1240px;margin:0 auto;padding:9rem 2rem 6rem}
 .for-year .price{font-size:2.25rem;margin-bottom:0.6rem}
 .price-was{display:flex;flex-wrap:wrap;gap:0.1rem 0.75rem;margin-bottom:0.5rem;font-size:1rem;color:var(--white-muted);font-variant-numeric:tabular-nums}
 .price-was s{text-decoration-thickness:1.5px}
-.expo{display:inline-block;margin-bottom:0.75rem;padding:0.25rem 0.6rem;border-radius:20px;border:0.5px solid rgba(168,213,162,0.3);background:rgba(168,213,162,0.15);color:var(--accent);font-size:0.68rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase}
 .note{font-size:0.85rem;line-height:1.55;color:var(--white-muted);margin-bottom:1.4rem}
 .plan-call .note{flex:1 1 auto}
 .plans[data-showing="month"] .for-year,.plans[data-showing="year"] .for-month{display:none}
@@ -181,7 +180,7 @@ footer{background:rgba(10,25,16,0.9);padding:4rem;display:flex;justify-content:s
   <header class="head">
     <p class="kicker fade-up fade-up-1">Pricing</p>
     <h1 class="fade-up fade-up-2">One plan, priced by your size</h1>
-    <p class="fade-up fade-up-3">Every feature is in every size. The only difference between the prices is how many people are in active pairings and groups. Your first <span data-trial-days>30</span> days are free.</p>
+    <p class="fade-up fade-up-3">Every feature is in every size. The only difference between the prices is how many people are in active pairings and groups. Your first 30 days are free.</p>
   </header>
 
   <div class="cycle glass" role="group" aria-label="How often to pay">
@@ -197,12 +196,11 @@ footer{background:rgba(10,25,16,0.9);padding:4rem;display:flex;justify-content:s
         <p class="note">Billed each month after your 30 free days.</p>
       </div>
       <div class="for-year">
-        <p class="price-was"><s aria-label="Twelve monthly payments, $1,164">$1,164</s><s aria-label="Yearly price, $931.20">$931.20</s></p>
-        <p class="price">$744.96<span>for your first year</span></p>
-        <p class="expo">Expo 2026</p>
-        <p class="note">Billed once a year after your 60 free days. Renews at $931.20 a year.</p>
+        <p class="price-was"><s aria-label="Twelve monthly payments, $1,164">$1,164</s></p>
+        <p class="price">$931.20<span>a year</span></p>
+        <p class="note">Billed once a year after your 30 free days.</p>
       </div>
-      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=200&amp;cycle=month" data-size="200"><span>Start your <span class="nb"><span data-trial-days>30</span>-day</span> free trial</span></a>
+      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=200&amp;cycle=month" data-size="200"><span>Start your <span class="nb">30-day</span> free trial</span></a>
     </article>
 
     <article class="plan glass-strong">
@@ -212,12 +210,11 @@ footer{background:rgba(10,25,16,0.9);padding:4rem;display:flex;justify-content:s
         <p class="note">Billed each month after your 30 free days.</p>
       </div>
       <div class="for-year">
-        <p class="price-was"><s aria-label="Twelve monthly payments, $1,764">$1,764</s><s aria-label="Yearly price, $1,411.20">$1,411.20</s></p>
-        <p class="price">$1,128.96<span>for your first year</span></p>
-        <p class="expo">Expo 2026</p>
-        <p class="note">Billed once a year after your 60 free days. Renews at $1,411.20 a year.</p>
+        <p class="price-was"><s aria-label="Twelve monthly payments, $1,764">$1,764</s></p>
+        <p class="price">$1,411.20<span>a year</span></p>
+        <p class="note">Billed once a year after your 30 free days.</p>
       </div>
-      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=500&amp;cycle=month" data-size="500"><span>Start your <span class="nb"><span data-trial-days>30</span>-day</span> free trial</span></a>
+      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=500&amp;cycle=month" data-size="500"><span>Start your <span class="nb">30-day</span> free trial</span></a>
     </article>
 
     <article class="plan glass-strong">
@@ -227,12 +224,11 @@ footer{background:rgba(10,25,16,0.9);padding:4rem;display:flex;justify-content:s
         <p class="note">Billed each month after your 30 free days.</p>
       </div>
       <div class="for-year">
-        <p class="price-was"><s aria-label="Twelve monthly payments, $2,964">$2,964</s><s aria-label="Yearly price, $2,371.20">$2,371.20</s></p>
-        <p class="price">$1,896.96<span>for your first year</span></p>
-        <p class="expo">Expo 2026</p>
-        <p class="note">Billed once a year after your 60 free days. Renews at $2,371.20 a year.</p>
+        <p class="price-was"><s aria-label="Twelve monthly payments, $2,964">$2,964</s></p>
+        <p class="price">$2,371.20<span>a year</span></p>
+        <p class="note">Billed once a year after your 30 free days.</p>
       </div>
-      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=1000&amp;cycle=month" data-size="1000"><span>Start your <span class="nb"><span data-trial-days>30</span>-day</span> free trial</span></a>
+      <a class="btn-primary" href="https://app.trydiscipler.com/signup?size=1000&amp;cycle=month" data-size="1000"><span>Start your <span class="nb">30-day</span> free trial</span></a>
     </article>
 
     <article class="plan plan-call glass-strong">
@@ -316,18 +312,14 @@ footer{background:rgba(10,25,16,0.9);padding:4rem;display:flex;justify-content:s
   var plans = document.querySelector('.plans');
   var buttons = document.querySelectorAll('.cycle [data-cycle]');
   var signUps = document.querySelectorAll('a[data-size]');
-  var trialDays = document.querySelectorAll('[data-trial-days]');
 
   function show(cycle) {
     plans.dataset.showing = cycle;
     buttons.forEach(function (button) {
       button.setAttribute('aria-pressed', String(button.dataset.cycle === cycle));
     });
-    trialDays.forEach(function (days) {
-      days.textContent = cycle === 'year' ? '60' : '30';
-    });
     signUps.forEach(function (link) {
-      link.href = 'https://app.trydiscipler.com/signup?size=' + link.dataset.size + '&cycle=' + cycle + (cycle === 'year' ? '&code=EXPO26' : '');
+      link.href = 'https://app.trydiscipler.com/signup?size=' + link.dataset.size + '&cycle=' + cycle;
     });
   }
 
